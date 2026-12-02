@@ -12,6 +12,6 @@ const router = createBrowserRouter(routes);
 
 ReactDOM.createRoot(document.getElementById("root")!).render(
   <React.StrictMode>
-    <Greet name="nick" />
+    <RouterProvider router={router} />
   </React.StrictMode>,
 );
