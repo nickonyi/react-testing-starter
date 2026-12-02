@@ -12,7 +12,7 @@ describe("UserList", () => {
   it("should render a list of users", () => {
     const users: User[] = [
       { id: 1, name: "Nick" },
-      { id: 2, name: "Jason" },
+      { id: 2, name: "Jasonn" },
     ];
     render(<UserList users={[]} />);
 
