@@ -14,8 +14,12 @@ describe("UserList", () => {
       { id: 1, name: "Nick" },
       { id: 2, name: "Jasonn" },
     ];
-    render(<UserList users={[]} />);
+    render(<UserList users={users} />);
 
-    users.forEach((user) => {});
+    users.forEach((user) => {
+      const link = screen.getByRole("link", { name: user.name });
+      expect(link).toBeInTheDocument();
+      expect(link).toHaveAttribute("href", `/users/${user.id}`);
+    });
   });
 });
